@@ -2,10 +2,10 @@
   "site": {
     "name": "Shipmate Logistics",
     "tagline": "Every Mile, Mastered.",
-    "phone": "+91 77278 06089 / +91 73571 77827",
+    "phone": "+91 77278 06089",
     "phoneHref": "+917727806089",
     "email": "contact@shipmatelogistics.in",
-    "whatsappNumber": "917357177827",
+    "whatsappNumber": "917727806089",
     "whatsappMessage": "Hello Shipmate Logistics, I'd like to get a freight quote.",
     "address": "Arihant Arshiya, B-17, Flat no. 102, Paliphata, Dahiwali village, Khopoli - Pen Rd, Khalapur, Maharashtra 410203",
     "hours": "Mon - Sat: 9:00 AM - 7:00 PM | Dispatch desk: 24/7",
@@ -543,7 +543,7 @@
         },
         {
           "label": "Dispatch line",
-          "value": "+91 77278 06089 / +91 73571 77827"
+          "value": "+91 77278 06089"
         },
         {
           "label": "Email",

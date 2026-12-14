@@ -536,7 +536,7 @@
         if (loadVal) waMsg += `*Load Type:* ${loadVal}\n`;
         if (msgVal) waMsg += `*Details:* ${msgVal}\n`;
 
-        const waNumber = (getPath(data, "site.whatsappNumber") || "917357177827").replace(/\D/g, "");
+        const waNumber = (getPath(data, "site.whatsappNumber") || "917727806089").replace(/\D/g, "");
         const waUrl = `https://wa.me/${waNumber}?text=${encodeURIComponent(waMsg)}`;
 
         const payload = {
@@ -664,8 +664,8 @@
 
     if (!wa) return;
 
-    const waNum = data ? data.site.whatsappNumber : "917357177827";
-    const phoneHref = data ? `tel:${data.site.phoneHref || data.site.phone}` : "tel:+917357177827";
+    const waNum = data ? data.site.whatsappNumber : "917727806089";
+    const phoneHref = data ? `tel:${data.site.phoneHref || data.site.phone}` : "tel:+917727806089";
     const waMsg = data ? encodeURIComponent(data.site.whatsappMessage) : "";
     const waLink = `https://wa.me/${waNum}?text=${waMsg}`;
 

@@ -53,4 +53,4 @@ To replace any photo, simply upload your new image into the respective folder us
 If you ever need help with custom page layouts, adding new features, or server domain settings, contact your development team:
 
 - **Email**: `contact@shipmatelogistics.in`
-- **Phone**: +91 73571 77827 / +91 77278 06089
+- **Phone**: +91 77278 06089
